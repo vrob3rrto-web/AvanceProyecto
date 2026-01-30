@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleadmin.css">
+    <title>Panel Administrador | Tecmilenio</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Panel de Administrador</h1>
+            <p>Gestión de Talleres • Preparatoria Tecmilenio</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#alumnos">Alumnos</a></li>
+            <li><a href="#maestros">Maestros</a></li>
+            <li><a href="#talleres">Talleres</a></li>
+            <li class="logout"><a href="#cerrar">Cerrar Sesión</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="alumnos" class="tab-content">
+            <div class="section-header">
+                <h2>Gestión de Alumnos</h2>
+                <button class="btn-primary">+ Añadir Alumno</button>
+            </div>
+            <div class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Correo</th>
+                            <th>Taller</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="maestros" class="tab-content">
+            <div class="section-header">
+                <h2>Gestión de Maestros</h2>
+                <button class="btn-primary">+ Añadir Maestro</button>
+            </div>
+            <div class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Especialidad</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="talleres" class="tab-content">
+            <div class="section-header">
+                <h2>Gestión de Talleres</h2>
+                <button class="btn-primary">+ Crear Taller</button>
+            </div>
+            <div class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Taller</th>
+                            <th>Maestro</th>
+                            <th>Cupo</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Preparatoria Tecmilenio. Innovación Educativa.</p>
+    </footer>
+
+</body>
+
+</html>

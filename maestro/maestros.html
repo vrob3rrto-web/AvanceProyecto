@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Panel de Maestros para la gestión de talleres asignados">
+    <title>Panel de Docente | Talleres</title>
+    <link rel="stylesheet" href="stylesmaestro.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <div>
+                        <h1>Panel de Docente</h1>
+                        <p>Gestión de informaciones e inscripciones a talleres de Tecmilenio</p>
+                    </div>
+                </div>
+                <div class="user-info">
+                    <div class="avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="user-details">
+                        <p class="user-name">Prof. Carlos Rodríguez</p>
+                        <p class="user-role">Docente en Tecmilenio</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contenido principal -->
+        <div class="main-content">
+            <!-- Barra lateral de navegación -->
+            <aside class="sidebar">
+                <nav class="nav-menu">
+                    <ul>
+                        <li class="active">
+                            <a href="#talleres">
+                                <i class="fas fa-list-alt"></i>
+                                <span>Talleres</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <a href="#cerrar-sesion" class="logout-btn">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Cerrar sesión</span>
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Área de contenido -->
+            <main class="content-area">
+                <!-- Encabezado del contenido -->
+                <div class="content-header">
+                    <h2><i class="fas fa-list-alt"></i> Listado de Talleres</h2>
+                    <div class="actions">
+                        <button class="boton-actualizar">
+                            <i class="fas fa-sync-alt"></i> Actualizar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Estadísticas -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-chalkboard"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>5</h3>
+                            <p>Talleres Activos</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>87</h3>
+                            <p>Alumnos Inscritos</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-hourglass-half"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>2</h3>
+                            <p>Por Iniciar</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>3</h3>
+                            <p>Completados</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tabla de talleres -->
+                <section class="table-container">
+                    <div class="table-wrapper">
+                        <table id="tabla-talleres">
+                            <thead>
+                                <tr>
+                                    <th scope="col">ID</th>
+                                    <th scope="col">Nombre</th>
+                                    <th scope="col">Docente Asignado</th>
+                                    <th scope="col">Fecha de Inicio</th>
+                                    <th scope="col">Fecha de Término</th>
+                                    <th scope="col">Alumnos Inscritos</th>
+                                    <th scope="col">Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Los datos se cargarán desde la base de datos -->
+                                <!-- Ejemplo de fila (simulando datos de BD) -->
+                                <tr>
+                                    <td>TA-001</td>
+                                    <td>Robótica Básica</td>
+                                    <td>Prof. Carlos Rodríguez</td>
+                                    <td>15/03/2026</td>
+                                    <td>20/06/2026</td>
+                                    <td>24</td>
+                                    <td><span class="badge badge-active">Activo</span></td>
+                                    <td class="actions-cell">
+                                        <button class="action-btn view-btn" title="Ver detalles">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>TA-002</td>
+                                    <td>Programación en Python</td>
+                                    <td>Prof. Carlos Rodríguez</td>
+                                    <td>10/02/2026</td>
+                                    <td>15/05/2026</td>
+                                    <td>18</td>
+                                    <td><span class="badge badge-active">Activo</span></td>
+                                    <td class="actions-cell">
+                                        <button class="action-btn view-btn" title="Ver detalles">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>TA-003</td>
+                                    <td>Inteligencia Artificial</td>
+                                    <td>Prof. Ana Martínez</td>
+                                    <td>01/04/2026</td>
+                                    <td>30/06/2026</td>
+                                    <td>15</td>
+                                    <td><span class="badge badge-upcoming">Por iniciar</span></td>
+                                    <td class="actions-cell">
+                                        <button class="action-btn view-btn" title="Ver detalles">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>TA-004</td>
+                                    <td>Diseño Gráfico Digital</td>
+                                    <td>Prof. Carlos Rodríguez</td>
+                                    <td>05/01/2026</td>
+                                    <td>28/03/2026</td>
+                                    <td>22</td>
+                                    <td><span class="badge badge-completed">Completado</span></td>
+                                    <td class="actions-cell">
+                                        <button class="action-btn view-btn" title="Ver detalles">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>TA-005</td>
+                                    <td>Ciencias Ambientales</td>
+                                    <td>Prof. Laura González</td>
+                                    <td>20/04/2026</td>
+                                    <td>25/07/2026</td>
+                                    <td>8</td>
+                                    <td><span class="badge badge-upcoming">Por iniciar</span></td>
+                                    <td class="actions-cell">
+                                        <button class="action-btn view-btn" title="Ver detalles">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Información de base de datos -->
+                    <div class="db-info">
+                        <p><i class="fas fa-database"></i> Datos cargados desde la base de datos (MySQL) - Última
+                            actualización: Hoy, 15:30</p>
+                    </div>
+                </section>
+        </div>
+        </main>
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <p>©️ 2026 Universidad Tecmilenio. Todos los derechos reservados.</p>
+        <p>Sistema de Gestión de Talleres Docentes v2.1 | <span id="current-date"></span></p>
+    </footer>
+    </div>
+</body>
+
+</html>
